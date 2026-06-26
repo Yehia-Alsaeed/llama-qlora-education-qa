@@ -1,0 +1,15 @@
+accelerate
+bitsandbytes
+datasets
+evaluate
+huggingface_hub
+matplotlib
+pandas
+peft
+rouge_score
+scikit-learn
+sentencepiece
+torch
+tqdm
+transformers
+trl

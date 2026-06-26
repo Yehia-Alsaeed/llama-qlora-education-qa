@@ -1,0 +1,47 @@
+# Local datasets
+data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+
+# Generated outputs and model artifacts
+outputs/
+qlora_outputs/
+checkpoint-*/
+adapter_model*
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.json
+
+# Submission/report files
+*.pdf
+*.docx
+*.pptx
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Notebook and experiment tooling
+.ipynb_checkpoints/
+wandb/
+runs/
+
+# Environment variables and local credentials
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
