@@ -44,10 +44,16 @@ The report and script show that QLoRA fine-tuning improved performance over the 
 
 Key takeaway: parameter-efficient QLoRA fine-tuning was the main driver of improvement. In this experiment, the smaller Llama 3.2 3B model achieved the stronger exact-match score after fine-tuning.
 
+Detailed metric notes are available in [docs/results.md](docs/results.md).
+
+Safe illustrative prompt examples are available in [sample_prompts.md](sample_prompts.md).
+
 ## Repository Structure
 
 ```text
 llama_qlora_education_qa.py   Main experiment script
+docs/results.md               Exact-match and ROUGE result notes
+sample_prompts.md             Safe example prompts and target answer style
 requirements.txt              Python dependencies
 ```
 
